@@ -1,29 +1,36 @@
 # 🚀 Kotlin
 
-## Historia
-Kotlin fue desarrollado por **JetBrains** en 2011 y lanzado oficialmente en 2016. Su objetivo era mejorar la productividad de los desarrolladores de Java con una sintaxis más sencilla y moderna.
+##  Historia
+Kotlin fue creado por **JetBrains** en **2011** y lanzado oficialmente en **2016**.  
+- **Objetivo**: Ser una alternativa moderna y más eficiente que Java.
+- **Versiones importantes**: Kotlin 1.3 (corutinas), Kotlin 1.5 (optimización para multiplataforma).
+- **Visión a futuro**: Total integración con Android y expansión a Kotlin Multiplatform.
 
-##Campo de Aplicación
-Kotlin se usa en:
-- **Desarrollo móvil**: Es el lenguaje oficial de Android desde 2017.
-- **Aplicaciones de backend**: Compatible con frameworks como Spring Boot.
-- **Desarrollo multiplataforma**: Con Kotlin Multiplatform se pueden hacer apps para iOS y Android.
+##  Campo de Aplicación (Ejemplos Reales)
+Kotlin es usado en:
+- **Desarrollo móvil** → Es el lenguaje oficial de Android (Ej: Instagram, Trello).
+- **Backend web** → Compatible con Spring Boot y Ktor (Ej: sistemas de Uber).
+- **Desarrollo multiplataforma** → Aplicaciones iOS y Android con Kotlin Multiplatform (Ej: Netflix).
 
-## Tipado, Paradigmas y Ejecución
+##  Tipado, Paradigmas y Ejecución
 - **Tipado**: Estático y fuerte.
 - **Paradigmas**: Orientado a objetos y funcional.
-- **Ejecución**: Se compila a **bytecode** y corre en la JVM, pero también puede compilarse a JavaScript o código nativo.
+- **Ejecución**: **Compilado** a **bytecode** y corre en la JVM, también puede compilarse a **JavaScript o código nativo**.
 
-## IDEs Populares
-- **IntelliJ IDEA** - Oficialmente recomendado.
-- **Android Studio** - Basado en IntelliJ, optimizado para Kotlin.
+##  IDEs Populares
+| IDE          | Empresa       | Licencia      | Características |
+|-------------|--------------|--------------|----------------|
+| IntelliJ IDEA | JetBrains    | Gratuita/Pro  | Soporte nativo para Kotlin. |
+| Android Studio | Google      | Open-source  | Optimizado para desarrollo Android con Kotlin. |
 
-## Frameworks Populares
-- **Ktor** - Desarrollo web ligero.
-- **Jetpack Compose** - Creación de interfaces modernas para Android.
-- **Spring Boot** - Compatible con Kotlin.
+##  Frameworks Populares
+| Framework    | Empresa/Institución | Licencia | Características |
+|-------------|--------------------|----------|----------------|
+| Ktor       | JetBrains          | Open-source | Desarrollo web ligero. |
+| Jetpack Compose | Google | Open-source | UI moderna para Android. |
+| Spring Boot | Pivotal (VMware) | Open-source | Desarrollo backend robusto. |
 
-## Curiosidades
-- Kotlin es compatible con Java, lo que facilita la migración de proyectos.
-- Su nombre proviene de la **isla Kotlin**, cerca de San Petersburgo.
-- **Google recomienda Kotlin** como el lenguaje principal para Android.
+##  Curiosidades
+- Kotlin **es 100% interoperable con Java**, permitiendo usar código Java sin modificaciones.
+- El nombre "Kotlin" proviene de **una isla cerca de San Petersburgo**.
+- Google recomienda **Kotlin como el lenguaje principal** para Android.
