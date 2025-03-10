@@ -14,24 +14,15 @@ Aquí encontrarás información sobre varios **lenguajes de programación**, jun
 - [🚀 Kotlin](Kotlin)  
 - 
 
-###  Herramientas y Frameworks  
-- [ IDEs recomendados](IDEs)  
-- [ Frameworks populares](Frameworks)  
-
-###  Metodología SCRUM  
-- [ User Stories](UserStories)  
-- [ Product Backlog](ProductBacklog)  
-- [ Video del Daily SCRUM](DailySCRUM)  
-
 ---
 
 ## 📚 Acerca del Proyecto  
  Este proyecto forma parte de la práctica **ICB0005-UF1-PR01**. Nuestro objetivo es documentar lenguajes de programación y aplicar **SCRUM** en la planificación de una aplicación.
 
  **Equipo**:  
-- 🎓 **Paula Yaqueline Benitez Alcaraz**  
-- 🎓 **Ivan Castro Grativil**  
+- 🎓 **Paula Benitez Alcaraz**  
+- 🎓 **Ivan Castro Gratovil**  
 
 
-**Repositorio**: [GitHub - ICB0005-UF1-PR01](https://github.com/tuUsuario/ICB0005-UF1-PR01-grupo_X)  
+**Repositorio**: [GitHub - ICB0005-UF1-PR01](https://github.com/PAULAALCARAZ/ICB0005-UF1-PR01-Practica-Entornos-de-dearrollo)  
 **Fecha de entrega**: 🚀 *[14/03/2025]*  
