@@ -1,4 +1,4 @@
-# 🚀 Wiki sobre Lenguajes de Programación, IDEs y Frameworks  
+# 🌍Wiki sobre Lenguajes de Programación, IDEs y Frameworks  
 
 ![Logo del Proyecto](https://github.com/PAULAALCARAZ/ICB0005-UF1-PR01-Practica-Entornos-de-dearrollo/blob/main/lenguajes%20de%20programacio%CC%81n%20ma%CC%81s%20usados-2.jpeg?raw=true)
 
