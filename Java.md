@@ -1,30 +1,37 @@
 # ☕ Java
 
-## Historia
-Java fue creado por **James Gosling** en 1995 mientras trabajaba en Sun Microsystems. Su propósito inicial era desarrollar software para dispositivos electrónicos, pero pronto se convirtió en un lenguaje popular para aplicaciones empresariales, móviles y de escritorio.
+## 📜 Historia
+Java fue creado en **1995** por **James Gosling** mientras trabajaba en **Sun Microsystems** (ahora parte de Oracle).  
+- **Primera versión**: Java 1.0 en 1996.  
+- **Versiones importantes**: Java SE 5 (introdujo genéricos), Java 8 (lambdas y Streams), Java 17 (LTS más reciente).  
+- **Visión a futuro**: Se actualiza cada 6 meses, con mejoras en rendimiento, seguridad y compatibilidad con la nube.
 
-## Campo de Aplicación
-Java es ampliamente utilizado en:
-- **Aplicaciones empresariales**: como sistemas de gestión en grandes empresas.
-- **Desarrollo móvil**: Es el lenguaje principal de Android.
-- **Aplicaciones web**: Utilizado con frameworks como Spring Boot.
-- **Juegos y software de escritorio**: Minecraft fue desarrollado en Java.
+## 💼 Campo de Aplicación (Ejemplos Reales)
+Java es **altamente utilizado** en:
+- **Aplicaciones empresariales** → Usado en bancos y empresas (Ej: sistemas de stock en Amazon).
+- **Desarrollo móvil** → Base de Android antes de Kotlin (Ej: WhatsApp).
+- **Aplicaciones web** → Frameworks como Spring Boot (Ej: sitios bancarios).
+- **Juegos y software de escritorio** → Minecraft fue desarrollado en Java.
 
-## Tipado, Paradigmas y Ejecución
+## 🔍 Tipado, Paradigmas y Ejecución
 - **Tipado**: Estático y fuerte.
 - **Paradigmas**: Orientado a objetos, funcional.
-- **Ejecución**: Compilado a **bytecode**, ejecutado en la **JVM (Java Virtual Machine)**.
+- **Ejecución**: **Compilado** a **bytecode** y ejecutado en la **JVM (Java Virtual Machine)**.
 
-## IDEs Populares
-- **IntelliJ IDEA** (JetBrains) - Licencia gratuita para estudiantes.
-- **Eclipse** - Open-source.
-- **NetBeans** - Soportado por Apache.
+## 🖥️ IDEs Populares
+| IDE          | Empresa       | Licencia      | Características |
+|-------------|--------------|--------------|----------------|
+| IntelliJ IDEA | JetBrains    | Gratuita/Pro  | Soporte avanzado para Java y frameworks modernos. |
+| Eclipse      | Eclipse Foundation | Open-source  | Extensible con muchos plugins. |
+| NetBeans     | Apache       | Open-source  | Integrado con herramientas empresariales. |
 
-## Frameworks Populares
-- **Spring Boot** - Desarrollo web empresarial.
-- **Hibernate** - ORM para bases de datos.
-- **JavaFX** - Interfaces gráficas.
+## 📦 Frameworks Populares
+| Framework    | Empresa/Institución | Licencia | Características |
+|-------------|--------------------|----------|----------------|
+| Spring Boot | Pivotal (VMware) | Open-source | Desarrollo de aplicaciones web escalables. |
+| Hibernate   | Red Hat           | Open-source | Mapeo de bases de datos con ORM. |
+| JavaFX      | Oracle            | Open-source | Creación de interfaces gráficas. |
 
-## Curiosidades
-- Su nombre inicial era **Oak**, pero fue cambiado a Java en referencia al café de Java.
-- Más de **3,000 millones de dispositivos** ejecutan aplicaciones Java.
+## 🎉 Curiosidades
+- Java se llamó originalmente **Oak** pero fue cambiado debido a un conflicto de marca registrada.
+- Se estima que **más de 3 mil millones de dispositivos** ejecutan Java.
