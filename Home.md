@@ -1,6 +1,6 @@
 # 🚀 Wiki sobre Lenguajes de Programación, IDEs y Frameworks  
 
-![Logo del Proyecto](lenguajes de programación más usados-2.jpeg)
+![Logo del Proyecto](https://github.com/PAULAALCARAZ/ICB0005-UF1-PR01-Practica-Entornos-de-dearrollo/blob/main/lenguajes%20de%20programacio%CC%81n%20ma%CC%81s%20usados-2.jpeg?raw=true)
 
 Bienvenidos a la wiki de nuestro proyecto para la práctica **ICB0005-UF1-PR01**.  
 Aquí encontrarás información sobre varios **lenguajes de programación**, junto con sus entornos de desarrollo y frameworks más utilizados.  
