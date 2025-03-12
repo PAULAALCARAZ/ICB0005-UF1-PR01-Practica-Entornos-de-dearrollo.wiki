@@ -54,6 +54,6 @@ Jupyter Notebook | Proyecto Jupyter | Open-source | Ideal para ciencia de datos 
 <li data-start="3505" data-end="3579">Python se utiliza en la NASA para cálculos científicos y simulaciones.</li>
 <li data-start="3580" data-end="3649">Es uno de los lenguajes más populares en GitHub y Stack Overflow.</li>
 </ul>
-<p data-start="3651" data-end="3675"><strong data-start="3651" data-end="3673">Autor: [Ivan Castro Gratovil]</strong></p>
+<p data-start="3651" data-end="3675"><strong data-start="3651" data-end="3673">Autor: Ivan Castro Gratovil</strong></p>
 <!--EndFragment-->
 </body>
