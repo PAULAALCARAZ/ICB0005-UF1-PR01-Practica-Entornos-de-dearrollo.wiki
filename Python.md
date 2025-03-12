@@ -10,6 +10,7 @@ Python fue creado por **Guido van Rossum** y lanzado en 1991. Su objetivo era of
   - **Python 3.9+ (actualidad)** → Mejoras en rendimiento y tipado opcional.  
 - **Visión a futuro**: Python sigue evolucionando con mejoras en rendimiento, concurrencia y compatibilidad con tecnologías emergentes como IA y computación cuántica.  
 
+ **Fuente oficial**:
 🔗 [Historia de Python - Python.org](https://www.python.org/doc/essays/blurb/)  
 
 ---
@@ -27,6 +28,7 @@ Python es uno de los lenguajes más versátiles y se usa en múltiples áreas:
 - **Videojuegos y Gráficos** → Con Pygame se pueden desarrollar juegos sencillos.  
   - *Ejemplo*: **Civilization IV** usó Python en su motor de scripts.  
 
+ **Fuente oficial**:
 🔗 [Casos de uso de Python - Python.org](https://www.python.org/about/apps/)  
 
 ---
@@ -36,6 +38,7 @@ Python es uno de los lenguajes más versátiles y se usa en múltiples áreas:
 - **Paradigmas**: Multiparadigma (orientado a objetos, funcional e imperativo).  
 - **Ejecución**: Interpretado (se ejecuta directamente en tiempo de ejecución sin compilación previa).  
 
+ **Fuente oficial**:
 🔗 [Especificación del Lenguaje Python](https://docs.python.org/3/reference/)  
 
 ---
@@ -47,6 +50,7 @@ Python es uno de los lenguajes más versátiles y se usa en múltiples áreas:
 | **VS Code** | Microsoft | Open-source | Extensiones y compatibilidad con múltiples lenguajes. |  
 | **Jupyter Notebook** | Proyecto Jupyter | Open-source | Ideal para ciencia de datos e IA. |  
 
+ **Fuente oficial**:
 🔗 [PyCharm - JetBrains](https://www.jetbrains.com/pycharm/)  
 🔗 [VS Code - Microsoft](https://code.visualstudio.com/)  
 🔗 [Jupyter Notebook](https://jupyter.org/)  
@@ -61,6 +65,7 @@ Python es uno de los lenguajes más versátiles y se usa en múltiples áreas:
 | **TensorFlow** | Google | Open-source | Librería para Machine Learning e IA. |  
 | **FastAPI** | Comunidad Open Source | Open-source | Framework moderno para crear APIs rápidas con Python. |  
 
+ **Fuente oficial**:
 🔗 [Django - Documentación](https://www.djangoproject.com/)  
 🔗 [Flask - Documentación](https://flask.palletsprojects.com/en/2.3.x/)  
 🔗 [TensorFlow - Google](https://www.tensorflow.org/)  
