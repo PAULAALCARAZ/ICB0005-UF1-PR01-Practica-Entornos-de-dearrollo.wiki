@@ -73,4 +73,4 @@ Python es uno de los lenguajes más versátiles y se usa en múltiples áreas:
 - Python se utiliza en la **NASA** para cálculos científicos y simulaciones.  
 - Es uno de los lenguajes más populares en **GitHub** y **Stack Overflow**.  
 
-**Autor: [Ivan Castro Gratovil]**  
+**Autor: Ivan Castro Gratovil**  
