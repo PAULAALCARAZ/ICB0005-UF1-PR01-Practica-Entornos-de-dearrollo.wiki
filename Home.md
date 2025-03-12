@@ -12,7 +12,7 @@ Aquí encontrarás información sobre varios **lenguajes de programación**, jun
 ###  Lenguajes de Programación  
 - [☕ Java](Java)  
 - [🚀 Kotlin](Kotlin)  
-- 
+- [🐍 Python](Python)
 
 ---
 
